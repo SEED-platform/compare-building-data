@@ -516,7 +516,7 @@ tqdm = ">=4.69.0"
 
 [package.source]
 type = "directory"
-url = "../../../../../private/tmp/claude-504/s/040764572543/scratchpad/cp"
+url = "../comstock_processor"
 
 [[package]]
 name = "contourpy"
