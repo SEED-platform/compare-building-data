@@ -17,8 +17,8 @@ nbformat = "^5.10.4"
 nbconvert = "^7.16.6"
 jupyter = "^1.1.1"
 
-# you must checkout comstock_processor manually for now
-comstock-processor = {path = "../comstock_processor", develop = true}
+# Not on PyPI. Pinned to the merge commit of NatLabRockies/building-energy-profiles#109 (metadata columns option).
+building-energy-profiles = {git = "https://github.com/NatLabRockies/building-energy-profiles.git", rev = "40cfc8f7bd0600ed67c5183982003f01157b3235"}
 
 
 [tool.poetry.group.dev.dependencies]

@@ -217,6 +217,34 @@ webencodings = "*"
 css = ["tinycss2 (>=1.1.0)"]
 
 [[package]]
+name = "building-energy-profiles"
+version = "0.1.0"
+description = "Download and analyze NLR ComStock and ResStock data."
+optional = false
+python-versions = ">=3.12"
+groups = ["main"]
+markers = "sys_platform == \"win32\" or sys_platform == \"emscripten\" or sys_platform != \"win32\" and sys_platform != \"emscripten\""
+files = []
+develop = false
+
+[package.dependencies]
+fastparquet = ">=2026.5.0"
+geopandas = ">=1.1.4"
+matplotlib = ">=3.11.1"
+openpyxl = ">=3.1.5"
+pandas = ">=2.2.2,<4"
+pyarrow = ">=25.0.0"
+requests = ">=2.32.5"
+seaborn = ">=0.13.2"
+tqdm = ">=4.69.0"
+
+[package.source]
+type = "git"
+url = "https://github.com/NatLabRockies/building-energy-profiles.git"
+reference = "40cfc8f7bd0600ed67c5183982003f01157b3235"
+resolved_reference = "40cfc8f7bd0600ed67c5183982003f01157b3235"
+
+[[package]]
 name = "certifi"
 version = "2026.10.23"
 description = "Python package for providing Mozilla's CA Bundle."
@@ -492,31 +520,6 @@ files = [
 
 [package.extras]
 test = ["pytest"]
-
-[[package]]
-name = "comstock-processor"
-version = "0.1.0"
-description = "A tool to download and process ComStock data."
-optional = false
-python-versions = ">=3.12"
-groups = ["main"]
-markers = "sys_platform == \"win32\" or sys_platform == \"emscripten\" or sys_platform != \"win32\" and sys_platform != \"emscripten\""
-files = []
-develop = true
-
-[package.dependencies]
-fastparquet = ">=2026.5.0"
-geopandas = ">=1.1.4"
-matplotlib = ">=3.11.1"
-pandas = ">=3.0.5"
-pyarrow = ">=25.0.0"
-requests = ">=2.32.5"
-seaborn = ">=0.13.2"
-tqdm = ">=4.69.0"
-
-[package.source]
-type = "directory"
-url = "../comstock_processor"
 
 [[package]]
 name = "contourpy"
@@ -4097,4 +4100,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "374414a9302a0e43b22b6996b8ba9e27ce2b164f7a42f138eb7c47f358c8a0fb"
+content-hash = "6442c1bb0c53ea6a634d4981c4e5a0871def1e9af75efe3dc37807064a16c38f"

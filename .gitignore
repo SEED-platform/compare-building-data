@@ -17,6 +17,11 @@ datasets/comstock/comstock_metadata.parquet
 datasets/comstock/All-All-All-0-selected_metadata.csv
 datasets/comstock/CO-*.csv
 datasets/comstock/timeseries
+# building-energy-profiles caches: per state/county metadata partitions, selected metadata, upgrade lookups
+datasets/comstock/raw_metadata/
+datasets/comstock/release_*-selected_metadata.csv
+datasets/comstock/release_*-upgrades_lookup.json
+datasets/comstock/release_*-measure_name_crosswalk.csv
 
 # release file
 compare_building_data.pdf
