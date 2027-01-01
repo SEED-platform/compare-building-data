@@ -241,8 +241,8 @@ tqdm = ">=4.69.0"
 [package.source]
 type = "git"
 url = "https://github.com/NatLabRockies/building-energy-profiles.git"
-reference = "701127b9f668c4319cda7656d1128398caccf7c2"
-resolved_reference = "701127b9f668c4319cda7656d1128398caccf7c2"
+reference = "40cfc8f7bd0600ed67c5183982003f01157b3235"
+resolved_reference = "40cfc8f7bd0600ed67c5183982003f01157b3235"
 
 [[package]]
 name = "certifi"
@@ -4100,4 +4100,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "b0b1e59a6f60c67d3a2a080f85f416cc60bfb76192c791b58b44a01ea14961e2"
+content-hash = "6442c1bb0c53ea6a634d4981c4e5a0871def1e9af75efe3dc37807064a16c38f"
