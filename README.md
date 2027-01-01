@@ -8,7 +8,7 @@ kBtu per square foot. Lower is more efficient.
 
 | Source | What it is | Year used |
 | --- | --- | --- |
-| [ComStock](https://comstock.nlr.gov/) | NLR's computer models of the U.S. commercial building stock | 2024 release 1 (2018 weather) |
+| [ComStock](https://comstock.nlr.gov/) | NLR's computer models of the U.S. commercial building stock | 2025 release 3 (2018 weather) |
 | [CBECS](https://www.eia.gov/consumption/commercial/) | EIA survey of a sample of U.S. commercial buildings | 2018 |
 | [ENERGY STAR Portfolio Manager (ESPM)](https://portfoliomanager.energystar.gov/dataExplorer/) | Reported energy use from buildings that benchmark, via Data Explorer | 2024 (2022 and 2023 also pulled) |
 | [ASHRAE Standard 100](https://www.ashrae.org/technical-resources/bookstore/standard-100) | Energy efficiency standard for existing buildings, with EUI targets | 2024 |
@@ -27,6 +27,8 @@ A few things to keep in mind when reading them:
 - The ESPM value for a climate zone is the average of each property type's percentile, so every property type counts the same
   regardless of how many buildings it has.
 - CBECS and ComStock percentiles are calculated from the individual buildings without their sample weights.
+- ComStock publishes each simulated building once for every county it represents. The comparison counts each building once,
+  in the climate zone it was simulated in (`in.as_simulated_ashrae_iecc_climate_zone_2006`).
 
 ## What is in this repository
 
@@ -42,11 +44,11 @@ A few things to keep in mind when reading them:
 
 ## Running it
 
-You need Python 3.12 and [Poetry](https://python-poetry.org/). The ComStock helper library is not on PyPI, so clone it next to
-this repository first (CI uses the commit pinned in `.github/workflows/ci.yml`):
+You need Python 3.12 and [Poetry](https://python-poetry.org/). ComStock data is downloaded with
+[building-energy-profiles](https://github.com/NatLabRockies/building-energy-profiles), which is not on PyPI. Poetry installs it
+from GitHub at the commit pinned in `pyproject.toml`:
 
 ```bash
-git clone https://github.com/SEED-platform/comstock-processor.git ../comstock_processor
 pip install poetry
 poetry install
 ```
@@ -54,8 +56,10 @@ poetry install
 Then open the notebooks in Jupyter (`poetry run jupyter lab`) and run them in order:
 
 1. `1_pull_data.ipynb` only when you want fresh ESPM data. A full pull takes about an hour. The committed CSVs are enough otherwise.
-2. `2_analysis.ipynb` writes the comparison charts. The first run downloads about 1.2 GB of ComStock data to `datasets/comstock/`.
-   Set `espm_year` in the first cell to compare against a different ESPM year.
+2. `2_analysis.ipynb` writes the comparison charts. The first run downloads the ComStock metadata columns it needs for every
+   state and county, about 100 MB in roughly 3 minutes, to `datasets/comstock/raw_metadata/`. It also writes a combined 0.7 GB
+   CSV to `datasets/comstock/`. Later runs reuse those files. Set `comstock_release` in the first cell to use another ComStock release (`release_1`, `release_2`, or `release_3`), and
+   `espm_year` to compare against a different ESPM year.
 3. `3_espm_year_comparison.ipynb` writes the year over year charts. It only needs the ESPM CSVs and runs in seconds.
 
 ## Development

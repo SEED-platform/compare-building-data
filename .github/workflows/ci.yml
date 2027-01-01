@@ -23,17 +23,6 @@ jobs:
         uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Checkout comstock_processor
-        uses: actions/checkout@v7
-        with:
-          repository: SEED-platform/comstock-processor
-          # pinned: first commit requiring pyarrow>=25; ComStockProcessor API unchanged from 78949ea. Later commits (from 9d548b1) rework the class and then rename the package.
-          ref: c331ebe4564e637f7b94f332e51e31ea409274ae
-          path: comstock_processor
-      - name: Move comstock-processor to expected location
-        run: |
-          mkdir -p ../
-          mv comstock_processor ../comstock_processor
       - name: Install Poetry
         run: |
           curl -sSL https://install.python-poetry.org | python -
