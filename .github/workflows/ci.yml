@@ -60,6 +60,18 @@ jobs:
             export PATH="$HOME/.local/bin:/c/Users/runneradmin/AppData/Roaming/Python/Scripts:$PATH"
           fi
           poetry run pre-commit run --all-files
+      - name: Run tests
+        run: |
+          if [[ "$RUNNER_OS" == "Windows" ]]; then
+            export PATH="$HOME/.local/bin:/c/Users/runneradmin/AppData/Roaming/Python/Scripts:$PATH"
+          fi
+          poetry run pytest
+      - name: Run ESPM year comparison notebook
+        run: |
+          if [[ "$RUNNER_OS" == "Windows" ]]; then
+            export PATH="$HOME/.local/bin:/c/Users/runneradmin/AppData/Roaming/Python/Scripts:$PATH"
+          fi
+          poetry run jupyter nbconvert --to html --execute 3_espm_year_comparison.ipynb --output espm_year_comparison-${{ github.run_id }}.html
       # Running notebook will download the comstock data and run
       # the entire notebook. It will take ~10 minutes to run on CI because
       # the data are downloaded every time.

@@ -1,0 +1,85 @@
+building_subtype,2022,2023,2024,change,percent_change,properties_2024
+Adult Education,49.5,56.2,58.3,8.8,17.78,100-249
+Ambulatory Surgical Center,160.2,158.3,153.3,-6.9,-4.31,100-249
+Aquarium,,346.5,272.4,,,6-29
+Bank Branch,90.1,76.2,73.4,-16.7,-18.53,"2,500-9,999"
+Bar/Nightclub,122.7,102.0,101.8,-20.9,-17.03,30-49
+Barracks,40.2,43.15,39.85,-0.35,-0.87,50-99
+Bowling Alley,68.5,70.8,71.7,3.2,4.67,50-99
+Casino,117.6,149.5,140.8,23.2,19.73,30-49
+College/University,81.4,75.8,76.3,-5.1,-6.27,"1,000-2,499"
+Convenience Store with Gas Station,261.3,186.85,,,,≤5
+Convention Center,70.75,68.8,70.5,-0.25,-0.35,50-99
+Courthouse,59.05,55.3,55.9,-3.15,-5.33,250-500
+Data Center,308.6,405.4,193.85,-114.75,-37.18,500-999
+Distribution Center,19.6,18.2,18.1,-1.5,-7.65,"2,500-9,999"
+Drinking Water Treatment & Distribution,257.2,225.5,246.05,-11.15,-4.34,50-99
+Enclosed Mall,48.95,47.35,47.7,-1.25,-2.55,250-500
+Energy/Power Station,142.3,113.3,95.5,-46.8,-32.89,30-49
+Fast Food Restaurant,505.9,498.25,499.9,-6.0,-1.19,"1,000-2,499"
+Financial Office,69.6,68.0,64.9,-4.7,-6.75,250-500
+Fire Station,82.0,75.9,73.4,-8.6,-10.49,"1,000-2,499"
+Fitness Center/Health Club/Gym,89.1,93.2,96.7,7.6,8.53,500-999
+Food Sales,67.5,79.5,107.2,39.7,58.81,30-49
+Food Service,263.1,256.4,246.8,-16.3,-6.2,"2,500-9,999"
+Hospital (General Medical & Surgical),226.8,221.9,223.7,-3.1,-1.37,"1,000-2,499"
+Hotel,71.45,69.8,70.0,-1.45,-2.03,"2,500-9,999"
+Ice/Curling Rink,130.4,133.3,134.8,4.4,3.37,100-249
+Indoor Arena,83.35,80.9,71.6,-11.75,-14.1,50-99
+K-12 School,50.9,49.2,47.3,-3.6,-7.07,"2,500-9,999"
+Laboratory,194.8,182.55,175.8,-19.0,-9.75,"1,000-2,499"
+Library,66.2,63.8,63.3,-2.9,-4.38,"1,000-2,499"
+Lifestyle Center,63.3,63.0,68.3,5.0,7.9,250-500
+Mailing Center/Post Office,70.9,62.3,62.15,-8.75,-12.34,50-99
+Manufacturing/Industrial Plant,56.0,52.95,50.9,-5.1,-9.11,"2,500-9,999"
+Medical Office,78.1,75.8,73.8,-4.3,-5.51,"2,500-9,999"
+Mixed Use Property,60.25,61.0,60.3,0.05,0.08,"1,000-2,499"
+Movie Theater,78.4,75.4,75.6,-2.8,-3.57,500-999
+Multifamily Housing,51.1,47.8,45.9,-5.2,-10.18,"50,000-99,999"
+Museum,61.2,57.6,62.4,1.2,1.96,250-500
+Non-Refrigerated Warehouse,24.9,22.5,20.0,-4.9,-19.68,"2,500-9,999"
+Office,54.1,51.5,50.8,-3.3,-6.1,"10,000-49,999"
+Other,56.0,48.0,58.55,2.55,4.55,"2,500-9,999"
+Other - Education,51.1,48.9,48.7,-2.4,-4.7,250-500
+Other - Entertainment/Public Assembly,66.3,62.7,59.6,-6.7,-10.11,250-500
+Other - Lodging/Residential,63.4,49.1,55.05,-8.35,-13.17,250-500
+Other - Public Service,56.15,53.2,51.7,-4.45,-7.93,"1,000-2,499"
+Other - Recreation,58.1,59.55,61.2,3.1,5.34,"1,000-2,499"
+Other - Restaurant/Bar,394.0,341.6,214.7,-179.3,-45.51,100-249
+Other - Retail/Mall,52.3,47.65,46.3,-6.0,-11.47,250-500
+Other - Services,53.85,53.0,51.85,-2.0,-3.71,250-500
+Other - Specialty Hospital,132.2,132.15,135.0,2.8,2.12,250-500
+Other - Stadium,50.3,85.1,83.0,32.7,65.01,6-29
+Other - Technology/Science,128.75,198.0,201.6,72.85,56.58,500-999
+Other - Utility,64.85,62.0,62.7,-2.15,-3.32,250-500
+Outpatient Rehabilitation/Physical Therapy,86.0,84.25,51.65,-34.35,-39.94,"1,000-2,499"
+Parking,13.45,13.6,14.4,0.95,7.06,"1,000-2,499"
+Performing Arts,76.0,67.1,65.9,-10.1,-13.29,250-500
+"Personal Services (Health/Beauty, Dry Cleaning, etc.)",63.0,55.15,53.8,-9.2,-14.6,30-49
+Police Station,90.0,85.6,81.8,-8.2,-9.11,500-999
+Pre-school/Daycare,52.9,49.2,49.2,-3.7,-6.99,250-500
+Prison/Incarceration,116.0,108.3,106.2,-9.8,-8.45,250-500
+Refrigerated Warehouse,66.5,66.4,62.8,-3.7,-5.56,250-500
+Residence Hall/Dormitory,66.2,65.7,64.8,-1.4,-2.11,500-999
+Residential Care Facility,102.2,93.25,93.1,-9.1,-8.9,500-999
+Restaurant,165.65,186.6,188.2,22.55,13.61,100-249
+Retail Store,68.6,64.0,64.1,-4.5,-6.56,"10,000-49,999"
+Self-Storage Facility,6.9,6.7,6.8,-0.1,-1.45,"2,500-9,999"
+Senior Living Community,68.3,64.7,64.65,-3.65,-5.34,"1,000-2,499"
+Single Family Home,27.3,41.5,37.35,10.05,36.81,500-999
+Social/Meeting Hall,56.9,52.1,56.85,-0.05,-0.09,500-999
+Stadium (Closed),76.4,75.05,75.4,-1.0,-1.31,6-29
+Stadium (Open),67.45,61.05,64.1,-3.35,-4.97,50-99
+Strip Mall,61.4,64.8,63.3,1.9,3.09,"1,000-2,499"
+Supermarket/Grocery Store,206.25,165.1,162.5,-43.75,-21.21,"2,500-9,999"
+Swimming Pool,85.9,71.0,68.65,-17.25,-20.08,50-99
+Transportation Terminal/Station,61.45,59.8,57.6,-3.85,-6.27,250-500
+Urgent Care/Clinic/Other Outpatient,87.35,86.9,82.65,-4.7,-5.38,250-500
+Vehicle Dealership,67.95,70.6,58.7,-9.25,-13.61,250-500
+Vehicle Repair Services,63.8,64.85,62.2,-1.6,-2.51,500-999
+Veterinary Office,137.9,131.2,106.8,-31.1,-22.55,50-99
+Vocational School,60.9,52.4,54.4,-6.5,-10.67,50-99
+Wastewater Treatment Plant,350.8,434.7,368.5,17.7,5.05,50-99
+Wholesale Club/Supercenter,68.9,71.8,62.8,-6.1,-8.85,500-999
+Worship Facility,41.9,39.5,37.6,-4.3,-10.26,"1,000-2,499"
+Zoo,113.6,133.0,121.25,7.65,6.73,6-29
