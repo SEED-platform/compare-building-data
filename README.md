@@ -8,7 +8,7 @@ kBtu per square foot. Lower is more efficient.
 
 | Source | What it is | Year used |
 | --- | --- | --- |
-| [ComStock](https://comstock.nrel.gov/) | NLR's computer models of the U.S. commercial building stock | 2024 release 1 (2018 weather) |
+| [ComStock](https://comstock.nlr.gov/) | NLR's computer models of the U.S. commercial building stock | 2024 release 1 (2018 weather) |
 | [CBECS](https://www.eia.gov/consumption/commercial/) | EIA survey of a sample of U.S. commercial buildings | 2018 |
 | [ENERGY STAR Portfolio Manager (ESPM)](https://portfoliomanager.energystar.gov/dataExplorer/) | Reported energy use from buildings that benchmark, via Data Explorer | 2024 (2022 and 2023 also pulled) |
 | [ASHRAE Standard 100](https://www.ashrae.org/technical-resources/bookstore/standard-100) | Energy efficiency standard for existing buildings, with EUI targets | 2024 |
