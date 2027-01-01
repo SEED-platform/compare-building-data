@@ -42,6 +42,8 @@ def one_row_per_building(meta_df: pd.DataFrame) -> pd.DataFrame:
     Keeps the columns that do not vary between a building's rows, sums ``weight``, and adds ``EUI_kBTUft2``. State and county
     are dropped because a building can represent several.
     """
-    buildings = meta_df.groupby(BUILDING_ID, as_index=False, sort=True).agg({column: "first" for column in BUILDING_COLUMNS} | {WEIGHT: "sum"})
+    buildings = meta_df.groupby(BUILDING_ID, as_index=False, sort=True).agg(
+        {column: "first" for column in BUILDING_COLUMNS} | {WEIGHT: "sum"}
+    )
     buildings[CLIMATE_ZONE] = buildings[CLIMATE_ZONE].astype(str)
     return add_eui_kbtu(buildings)
